@@ -17,6 +17,7 @@ const OG_LOCALE: Record<Lang, string> = { en: "en_US", ko: "ko_KR" };
 export function rootMetadata(lang: Lang): Metadata {
   return {
     metadataBase: METADATA_BASE,
+    verification: { other: { "naver-site-verification": "2f73987e212aa22e6a347071df55e307507399d9" } },
     openGraph: {
       type: "website",
       siteName: lang === "ko" ? site.name : site.nameEn,
